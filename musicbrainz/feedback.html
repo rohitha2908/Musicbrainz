@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Feedback | Learn Music Online</title>
+
+  <style>
+    /* ====== Page Background & Styling ====== */
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      padding: 0;
+      color: #333;
+      /* 🎵 Free music-themed background (Unsplash) */
+      background-image: url('https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1600&q=80');
+      background-size: cover;
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+      background-position: center;
+    }
+
+    /* Semi-transparent overlay for better text contrast */
+    body::before {
+      content: "";
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.4);
+      z-index: -1;
+    }
+
+    /* ====== Navbar ====== */
+    header {
+      background-color: rgba(43, 43, 82, 0.9);
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    nav a:hover,
+    nav a.active {
+      color: #ffda79;
+    }
+
+    /* ====== Feedback Section ====== */
+    .feedback {
+      background-color: rgba(255, 255, 255, 0.9);
+      width: 60%;
+      margin: 60px auto;
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+      text-align: center;
+      backdrop-filter: blur(6px);
+    }
+
+    .feedback h2 {
+      color: #2b2b52;
+      margin-bottom: 20px;
+    }
+
+    .feedback p {
+      font-size: 1.1em;
+      margin-bottom: 25px;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    input, textarea, select {
+      width: 80%;
+      max-width: 500px;
+      padding: 10px;
+      margin: 10px 0;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 1em;
+      font-family: inherit;
+    }
+
+    textarea {
+      resize: none;
+      height: 120px;
+    }
+
+    button {
+      background-color: #2b2b52;
+      color: white;
+      padding: 12px 25px;
+      border: none;
+      border-radius: 8px;
+      font-size: 1em;
+      cursor: pointer;
+      margin-top: 10px;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background-color: #ffda79;
+      color: #2b2b52;
+      font-weight: 600;
+    }
+
+    /* ====== Footer ====== */
+    footer {
+      background-color: rgba(43, 43, 82, 0.9);
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+      font-size: 0.9em;
+    }
+
+    /* ====== Responsive Design ====== */
+    @media (max-width: 768px) {
+      .feedback {
+        width: 90%;
+        padding: 25px;
+      }
+
+      input, textarea, select {
+        width: 95%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ====== Header Section ====== -->
+  <header>
+    <h1>Learn Music Online</h1>
+   <nav>
+    <a href="feedback.html">Feedback</a>
+    <a href="about.html">About</a>
+    <a href="instruments.html">Instruments</a>
+    <a href="contact.html">Contact</a>
+    <a href="index.html">Home</a>
+  </nav>
+  </header>
+
+  <!-- ====== Feedback Section ====== -->
+  <section class="feedback">
+    <h2>We Value Your Feedback 🎵</h2>
+    <p>Tell us what you think about our lessons and website. Your suggestions help us improve!</p>
+
+    <form action="#" method="post">
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="email" name="email" placeholder="Your Email" required>
+      
+      <select name="rating" required>
+        <option value="">Rate Your Experience</option>
+        <option value="5">⭐️⭐️⭐️⭐️⭐️ Excellent</option>
+        <option value="4">⭐️⭐️⭐️⭐️ Good</option>
+        <option value="3">⭐️⭐️⭐️ Average</option>
+        <option value="2">⭐️⭐️ Below Average</option>
+        <option value="1">⭐️ Poor</option>
+      </select>
+
+      <textarea name="message" placeholder="Write your feedback here..." required></textarea>
+      <button type="submit">Submit Feedback</button>
+    </form>
+  </section>
+
+  <!-- ====== Footer ====== -->
+  <footer>
+    <p>© 2025 Learn Music Online | All Rights Reserved</p>
+    <p>Contact: learnmusic@gmail.com</p>
+  </footer>
+
+</body>
+</html>
+
+

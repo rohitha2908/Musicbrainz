@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us | Learn Music Online</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome for Icons -->
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: url('https://images.unsplash.com/photo-1507874457470-272b3c8d8ee2?auto=format&fit=crop&w=1470&q=80') no-repeat center center/cover;
+      margin: 0;
+      padding: 0;
+    }
+
+    .contact-container {
+      max-width: 600px;
+      background: rgba(255, 255, 255, 0.9);
+      margin: 80px auto;
+      padding: 40px;
+      border-radius: 20px;
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+      backdrop-filter: blur(8px);
+    }
+    nav {
+      background: rgba(255, 255, 255, 0.1);
+      display: flex;
+      justify-content: center;
+      padding: 10px 0;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 20px;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #ffeb3b;
+    }
+
+
+    h1 {
+      text-align: center;
+      color: #2b2b2b;
+      margin-bottom: 10px;
+      font-weight: 600;
+    }
+
+    h1 i {
+      color: #ff4081;
+    }
+
+    p {
+      text-align: center;
+      color: #555;
+      margin-bottom: 25px;
+    }
+
+    .contact-form {
+      display: flex;
+      flex-direction: column;
+    }
+
+    label {
+      margin-bottom: 5px;
+      color: #222;
+      font-weight: 500;
+    }
+
+    label i {
+      color: #ff4081;
+      margin-right: 6px;
+    }
+
+    input, textarea {
+      padding: 12px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 10px;
+      font-size: 15px;
+      transition: all 0.3s ease;
+      background: #fafafa;
+    }
+
+    input:focus, textarea:focus {
+      border-color: #ff4081;
+      box-shadow: 0 0 8px rgba(255, 64, 129, 0.4);
+      outline: none;
+    }
+
+    button {
+      padding: 12px;
+      background: linear-gradient(90deg, #ff4081, #ff6f61);
+      color: white;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      font-size: 16px;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: linear-gradient(90deg, #ff6f61, #ff4081);
+      transform: scale(1.03);
+    }
+
+    button i {
+      margin-right: 8px;
+    }
+
+    .contact-info {
+      margin-top: 30px;
+      text-align: center;
+      color: #333;
+      font-weight: 500;
+    }
+
+    .contact-info h3 {
+      color: #ff4081;
+      margin-bottom: 10px;
+    }
+
+    .contact-info i {
+      color: #ff6f61;
+      margin-right: 8px;
+    }
+
+    /* Responsive design for smaller screens */
+    @media (max-width: 650px) {
+      .contact-container {
+        margin: 40px 20px;
+        padding: 25px;
+      }
+
+      h1 {
+        font-size: 1.8rem;
+      }
+
+      button {
+        font-size: 15px;
+      }
+    }
+  </style>
+</head>
+<body>
+    <nav>
+      <a href="feedback.html">Feedback</a>
+      <a href="about.html">About</a>
+      <a href="instruments.html">Instruments</a>
+      <a href="contact.html">Contact</a>
+      <a href="index.html">Home</a>
+    </nav>
+  <div class="contact-container">
+    <h1><i class="fas fa-music"></i> Contact Us</h1>
+    <p>Have questions or feedback? We’d love to hear from you!</p>
+
+    <form class="contact-form" action="#" method="post">
+      <label for="name"><i class="fas fa-user"></i> Full Name</label>
+      <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+      <label for="email"><i class="fas fa-envelope"></i> Email Address</label>
+      <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+      <label for="message"><i class="fas fa-comment-dots"></i> Message</label>
+      <textarea id="message" name="message" placeholder="Write your message..." rows="5" required></textarea>
+
+      <button type="submit"><i class="fas fa-paper-plane"></i> Send Message</button>
+    </form>
+
+    <div class="contact-info">
+      <h3>Or reach us directly 🎧</h3>
+      <p><i class="fas fa-envelope"></i> info@learnmusiconline.com</p>
+      <p><i class="fas fa-phone-alt"></i> +91 9876******</p>
+      <p><i class="fas fa-map-marker-alt"></i> 123 Harmony Street, Music City, India</p>
+    </div>
+  </div>
+</body>
+</html>

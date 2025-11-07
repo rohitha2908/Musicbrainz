@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Instruments | Learn Music Online</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      background: linear-gradient(135deg, #d9a7c7, #fffcdc);
+    }
+
+    header {
+      text-align: center;
+      padding: 50px 20px 20px;
+      color: #2c2c2c;
+    }
+
+    header h1 {
+      color: #ff4081;
+    }
+    nav {
+      background: rgba(255, 255, 255, 0.1);
+      display: flex;
+      justify-content: center;
+      padding: 10px 0;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 20px;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #ffeb3b;
+    }
+
+    .instruments-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+      padding: 40px 60px;
+    }
+
+    .instrument-card {
+      background: white;
+      border-radius: 15px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+      overflow: hidden;
+      text-align: center;
+      transition: transform 0.3s ease;
+    }
+
+    .instrument-card:hover {
+      transform: translateY(-8px);
+    }
+
+    .instrument-card img {
+      width: 100%;
+      height: 230px;
+      object-fit: cover;
+    }
+
+    .instrument-info {
+      padding: 20px;
+    }
+
+    .instrument-info h2 {
+      color: #ff4081;
+    }
+
+    details {
+      background: #fff6f8;
+      border-radius: 10px;
+      padding: 10px 15px;
+      margin-top: 10px;
+      text-align: left;
+    }
+
+    summary {
+      background: linear-gradient(90deg, #ff4081, #ff6f61);
+      color: white;
+      padding: 10px;
+      border-radius: 8px;
+      cursor: pointer;
+      text-align: center;
+      font-weight: 600;
+      list-style: none;
+    }
+
+    details p {
+      color: #333;
+      font-size: 0.95rem;
+      padding: 10px;
+      margin: 0;
+    }
+
+    summary:hover {
+      background: linear-gradient(90deg, #ff6f61, #ff4081);
+    }
+  </style>
+</head>
+<body>
+    <nav>
+    <a href="feedback.html">Feedback</a>
+    <a href="about.html">About</a>
+    <a href="instruments.html">Instruments</a>
+    <a href="contact.html">Contact</a>
+    <a href="index.html">Home</a>
+  </nav>
+  <header>
+    <h1>Musical Instruments</h1>
+    <p>Explore and learn about your favorite instruments 🎵</p>
+  </header>
+
+  <div class="instruments-container">
+
+    <!-- GUITAR -->
+    <div class="instrument-card">
+      <img src="guitar.jpg" alt="Guitar">
+      <div class="instrument-info">
+        <h2>Guitar 🎸</h2>
+        <p>The guitar is a versatile string instrument played by strumming or plucking.</p>
+        <details>
+          <summary>Learn More</summary>
+          <p>The guitar is one of the most popular instruments worldwide. It’s used in pop, rock, and classical music. Acoustic guitars give warm tones, while electric ones create energy. It helps with rhythm, timing, and creativity.</p>
+        </details>
+      </div>
+    </div>
+
+    <!-- PIANO -->
+    <div class="instrument-card">
+      <img src="piano.jpg" alt="Piano">
+      <div class="instrument-info">
+        <h2>Piano 🎹</h2>
+        <p>The piano combines melody and harmony beautifully with 88 keys of music.</p>
+        <details>
+          <summary>Learn More</summary>
+          <p>The piano is known as the king of instruments for its range and versatility. It produces rich and emotional sounds used in classical, jazz, and pop. Playing piano improves coordination and focus.</p>
+        </details>
+      </div>
+    </div>
+
+    <!-- DRUMS -->
+    <div class="instrument-card">
+      <img src="drums 1.jpeg" alt="Drums">
+      <div class="instrument-info">
+        <h2>Drums 🥁</h2>
+        <p>Drums create rhythm, energy, and heartbeat for every music style.</p>
+        <details>
+          <summary>Learn More</summary>
+          <p>Drums control the tempo and rhythm in music. A drum set includes snare, bass, and cymbals. Drumming improves focus and coordination. It’s used in rock, jazz, and pop genres.</p>
+        </details>
+      </div>
+    </div>
+
+    <!-- VIOLIN -->
+    <div class="instrument-card">
+      <img src="violin 1.jpg" alt="Violin">
+      <div class="instrument-info">
+        <h2>Violin 🎻</h2>
+        <p>The violin is known for its emotional tone and classical elegance.</p>
+        <details>
+          <summary>Learn More</summary>
+          <p>The violin creates expressive melodies with a bow across its strings. It’s used in orchestras, classical, and modern music. Playing violin improves discipline and focus.</p>
+        </details>
+      </div>
+    </div>
+
+  </div>
+</body>
+</html>
+
+
+
+
+
